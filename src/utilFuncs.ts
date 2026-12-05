@@ -194,7 +194,7 @@ export const separatorFieldToPascalCase = (text: string, sep: string = "_"): Com
  * @return {string}
  */
 export function shortString(str: string, maxLength: number = 20): string {
-    return str.toString().length > maxLength ? str.toString().substr(0, maxLength) + "..." : str.toString();
+    return str.toString().length > maxLength ? str.toString().substring(0, maxLength) + "..." : str.toString();
 }
 
 /**
@@ -775,7 +775,7 @@ export async function csvFileToObject2(params: CsvToJsonParams): Promise<Respons
         // transform csv to object value
         const result: Array<ObjectType> = []
         const readStream = createReadStream(params.csvPath);
-        csv()
+        await csv()
             .fromStream(readStream)
             .subscribe((json) => {
                     result.push(json)

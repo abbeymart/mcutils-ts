@@ -87,7 +87,7 @@ export function fibos(num: number): Array<number> {
 }
 
 /**
- * fiboTail returns the last value of the fibonacci series, using tail call optimization.
+ * fiboTail returns the last value of the Fibonacci series, using tail call optimization.
  * The starting values of current and next are optional - should be set to 0 & 1 (default) - TODO: review/test
  * @param num
  * @param current
@@ -206,7 +206,7 @@ export function* reverseArrayGen<T>(arr: Array<T>) {
 }
 
 /**
- * pythagoras function returns all the arrays (Array<Array>) of a regular pythagoras [base, adjacent, hypothenus].
+ * Pythagoras function returns all the arrays (Array<Array>) of a regular Pythagoras [base, adjacent, hypothenus].
  */
 export const pythagoras = (limit: number): Array<Array<number>> => {
     const pResult: Array<Array<number>> = [];
@@ -223,7 +223,7 @@ export const pythagoras = (limit: number): Array<Array<number>> => {
 }
 
 /**
- * pythagorasGen generator function returns a series of the array value (<Array> of a regular pythagoras [base, adjacent, hypothenus].
+ * pythagorasGen generator function returns a series of the array value (<Array> of a regular Pythagoras [base, adjacent, hypothenus].
  */
 export function* pythagorasGen(limit: number): Generator<Array<number>> {
     let a: number, b: number;

@@ -3,6 +3,11 @@
 ***** Work-In-Progress ***** 
 - TODO: update documentation
 
+## Version 0.3.0
+
+- Release date: TBD
+- updated-deps-mctest0.6.2_mcresponse_v0.9.0-v0.3.0
+
 ## Version 0.2.7
 
 - Release date: May-31-2026

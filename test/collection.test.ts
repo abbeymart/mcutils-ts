@@ -161,7 +161,7 @@ import {
         },
     });
 
-    await postTestResult();
+   postTestResult();
 
     console.log(`\nTest Completed in ${Date.now() - startTime}ms\n`);
 })();
